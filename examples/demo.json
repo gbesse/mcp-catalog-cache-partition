@@ -1,0 +1,22 @@
+{
+  "observations": [
+    {
+      "key": "v2-en",
+      "observation": "worker-a",
+      "tools": [
+        {
+          "name": "lookup"
+        }
+      ]
+    },
+    {
+      "key": "v2-en",
+      "observation": "worker-b",
+      "tools": [
+        {
+          "name": "quote"
+        }
+      ]
+    }
+  ]
+}

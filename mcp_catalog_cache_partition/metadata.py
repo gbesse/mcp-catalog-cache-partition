@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Comparer les catalogues MCP entre variantes de la clé de cache', 'en': 'Compare MCP catalogs across cache-key variants', 'es': 'Comparar catálogos MCP entre variantes de la clave de caché'}

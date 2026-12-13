@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-catalog-cache-partition"
+version = "0.1.0a1"
+description = "FR: Comparer les catalogues MCP entre variantes de la clé de cache | EN: Compare MCP catalogs across cache-key variants | ES: Comparar catálogos MCP entre variantes de la clave de caché"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+mcp-catalog-cache-partition = "mcp_catalog_cache_partition.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_catalog_cache_partition*"]
